@@ -7,9 +7,9 @@ The latest updates can be found by following the devblog: [https://medium.com/@D
 ## Milestone 1 — Get the UMA files to compile
 **Done**
 ## Milestone 2 — Get SOMETHING UMA related to display on the screen. This could be a body part, shirt, armor, etc…
-**In Progress**
+**Done**
 ## Milestone 3 — Get an entire UMA to render correctly
-**Not Started**
+**In Progress** [https://github.com/DustMi/UmaInGodot-Poc/tree/DisplayAnEntireUMA](Branch Here)
 ## Milestone 4 — Get an UMA to change based on its “DNA”(e.g. legs get longer, Torso get thinner, etc…)
 **Not Started**
 ## Milestone 5 — Get clothes to be put on and off an UMA during runtime
