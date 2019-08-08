@@ -14,5 +14,8 @@ The latest updates can be found by following the devblog: [https://medium.com/@D
 **Not Started**
 ## Milestone 5 — Get clothes to be put on and off an UMA during runtime
 **Not Started**
-## Milestone 6 — Get an UMA to animate without breaking any of the functionality tested in the earlier Milestones
+## Milestone 6 — Get an UMA to animate
+**Not Started**
+## Milestone 7 - Polish
+This part is to make sure all the systems work together. Add any minor things that may have been left out. Create a small Demonstration.
 **Not Started**
